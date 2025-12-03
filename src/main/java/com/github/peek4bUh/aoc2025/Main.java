@@ -14,7 +14,8 @@ public class Main {
         Day2 day2 = new Day2();
 
         //day1.getPuzzle1().play();
-        day2.getPuzzle1().play();
+        //day2.getPuzzle1().play();
+        day2.getPuzzle2().play();
     }
 
 }
