@@ -74,7 +74,7 @@ public class Puzzle1 implements BasePuzzle {
             solution += getInvalidID(ranges.get(i));
         }
 
-        System.out.println("Solution 1a: " + solution);
+        System.out.println("Solution 2a: " + solution);
     }
 
     private long getInvalidID(String range) {
